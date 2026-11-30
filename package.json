@@ -32,7 +32,7 @@
 		"typescript": "5.8.2"
 	},
 	"dependencies": {
-		"@acala-network/chopsticks-utils": "^1.0.3",
+		"@acala-network/chopsticks-utils": "^1.6.5",
 		"@polkadot/api": "15.7.2",
 		"@types/blessed": "^0.1.25",
 		"@types/luxon": "^3.7.1",
